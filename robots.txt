@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aleksejworkers.github.io/100remdevice-site/sitemap.xml
